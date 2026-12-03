@@ -1,0 +1,6 @@
+{
+  "name": "TONYHOAIVU STUDIO",
+  "description": "All-in-One Professional Video Editor & Offline AI Creator by Tony Hoài Vũ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,73 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --studio-bg: #0D111B;
+    --studio-sidebar: #141B29;
+    --studio-panel: #192337;
+    --studio-primary: #168BFF;
+    --studio-accent: #00D4FF;
+    --studio-text: #FFFFFF;
+    --studio-text-secondary: #A4B1C4;
+    --studio-border: #28364B;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: #0D111B;
+    color: #FFFFFF;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.font-mono-tabular {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Studio dark scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0D111B;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #28364B;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3B4E6B;
+}
+
+/* Custom range inputs */
+input[type='range'].studio-range {
+  -webkit-appearance: none;
+  appearance: none;
+  background: #28364B;
+  height: 4px;
+  border-radius: 2px;
+  outline: none;
+}
+
+input[type='range'].studio-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: #00D4FF;
+  border: 2px solid #0D111B;
+  cursor: pointer;
+}
